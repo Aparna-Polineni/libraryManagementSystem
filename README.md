@@ -66,3 +66,8 @@ here is the breakdown:-
         - books.module.ts - feature module for books
         - books.component.ts - books component logic
         - books.component.html - books component template
+
+Add the details for typescript configurations as per tsconfig.json file
+
+Later add required webpack configurations as well in webpack.config.json
+

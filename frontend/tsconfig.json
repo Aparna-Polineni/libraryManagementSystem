@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "target": "es2015",                 //JS version output
+        "module": "esNext",                 //module code generation    
+        "moduleResolution": "node",         //resolve imports from node_modules
+        "outDir": "./dist",                 //compiled output location
+        "experimentalDecorators": true,     //enable angular decorators
+        "emitDecoratorMetadata": true,      //emit metadata for DI
+        "skipLibCheck": true,               //skip library type checks
+        "strict": true,                     //strict type checking
+        "types": ["webpack-env"]            //add webpack types
+    },
+    "include": ["src/**/*.ts"]              //compile all TS in src
+}

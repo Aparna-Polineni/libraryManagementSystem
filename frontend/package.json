@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "webpack",
+    "start": "webpack serve --mode development"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +21,7 @@
     "zone.js": "^0.15.1"
   },
   "devDependencies": {
+    "@types/webpack-env": "^1.18.8",
     "html-webpack-plugin": "^5.6.4",
     "ts-loader": "^9.5.4",
     "tslib": "^2.8.1",
