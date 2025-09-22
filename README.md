@@ -71,3 +71,9 @@ Add the details for typescript configurations as per tsconfig.json file
 
 Later add required webpack configurations as well in webpack.config.json
 
+week 2 - CRUD operations implementation for books, user authentication with JWT and frontend integration via Angular.
+
+Features implemented:
+Backend:
+
+Frontend:
